@@ -5,7 +5,7 @@ In this repo we have my submission to option 1 of the Cohen&Co Technical assesme
 
 The code contained, ie in main.py, is fairly well documented, but is also self explainatory. The output/result of running main.py is that a json file called "top_customers.json" is writen. This file contains the top five customers with respect to total spend. 
 
-To test that this code works one could run the following bash in which main.py is run, and then the contents of top_customers.json is piped to jq which provies a nicely formatted output.
+To test that this code works one could run the following bash in which main.py is run, and then the contents of top_customers.json is piped to jq which provides a nicely formatted output.
 
 
 
